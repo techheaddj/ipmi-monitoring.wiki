@@ -1,0 +1,2 @@
+Welcome to the ipmi-monitoring wiki!
+I made this powershell script due to one of our servers having a weird issue where I think the RAID card and Ubuntu Server 12.04 64 are not getting along. So, to save a little bit of money, I threw together this script to check on it every once in a while. If it passes, it checks again 10 minutes later. If it fails, it reboots, and then checks again in 5 minutes.
